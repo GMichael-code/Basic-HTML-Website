@@ -1,0 +1,171 @@
+body {
+  margin: 0;
+  padding: 20px;
+  color: #333;
+  line-height: 1.4;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+#hero {
+  text-align: center;
+  padding: 40px 0;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  margin-bottom: 5px;
+}
+
+#hero p {
+  color: gray;
+} /* Layout 3 Kolom (Grid) */
+#profile-summary {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.5fr; /* Membagi kolom sesuai proporsi mockup */
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+#profile-summary > div,
+#profile-summary > section {
+  padding: 20px;
+  border-right: 1px solid black;
+}
+
+#profile-summary > div:last-child {
+  border-right: none;
+}
+
+/* Projects Table-like List */
+#projects-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+#projects-list li {
+  padding: 10px;
+  border-bottom: 1px solid black;
+}
+
+#projects-list li:last-child {
+  border-bottom: none;
+}
+
+#testimonials {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.testimonial-card {
+  border: 2px solid black;
+  border-radius: 40px; /* Membuat bentuk oval/rounded sesuai gambar */
+  padding: 20px;
+  width: 30%;
+  min-height: 150px;
+}
+
+.testimonial-card cite {
+  display: block;
+  margin-top: 10px;
+  color: #888;
+  font-style: normal;
+  font-size: 0.9rem;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 1.2rem;
+}
+
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.centered-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.contact-card {
+  border: 2px solid black;
+  border-radius: 40px;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-family: inherit;
+  box-sizing: border-box; /* Agar padding tidak merusak lebar */
+}
+
+.submit-btn {
+  background-color: black;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #333;
+  transform: scale(1.05);
+}
